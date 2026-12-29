@@ -3,6 +3,19 @@ ESP32 and HX711 load-cell prototype for estimating stock of identical products.
 
 ![Wiring overview](hardware/circuit-diagram.svg)
 
+## Components Required
+
+| Quantity | Component | Purpose |
+| --- | --- | --- |
+| 1 | ESP32 DevKit | Controller |
+| 1 | HX711 breakout, 3.3 V logic compatible | Load-cell ADC |
+| 1 | Load cell rated for expected platform weight | Weight sensing |
+| 1 | LED and 330 Ω resistor | Low-stock indication |
+| 1 | Known calibration mass | Calibration reference |
+| 1 | Load-cell mounting platform | Weighing fixture |
+| 1 | USB cable / suitable USB power supply | Board power and programming |
+| As needed | Breadboard and jumper wires | Low-voltage bench connections |
+
 ## Features
 Weight smoothing, estimated unit count, low-stock LED, serial reporting and HX711 readiness timeout.
 
